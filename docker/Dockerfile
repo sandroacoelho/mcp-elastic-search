@@ -33,7 +33,7 @@ RUN --mount=type=cache,target=/root/.m2 mvn -B -q -DskipTests clean package \
 # ---- runtime stage -----------------------------------------------------------
 # Temurin JRE 25 on Alpine, pinned by digest. Tag at pin time: eclipse-temurin:25-jre-alpine.
 # Alpine's BusyBox provides `wget` for the HEALTHCHECK without adding packages.
-FROM eclipse-temurin@sha256:c707c0d18cb9e8556380719f80d96a7529d0746fbb42143893949b98ed2f8943
+FROM eclipse-temurin@sha256:edb3aa0f621796d8f5f9d602c7611ffdf015cd89e6ddda1894d85a3a99d170a8
 
 LABEL org.opencontainers.image.title="mcp-elastic-search" \
       org.opencontainers.image.description="Read-only Elasticsearch MCP server (Java 25 + Spring AI, HTTP/SSE)" \
